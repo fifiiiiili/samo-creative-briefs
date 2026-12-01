@@ -1,7 +1,8 @@
 # samo 创意方案
 
-[打开方案网页](https://fifiiiiili.github.io/samo-creative-briefs/)
+- [斥候开路，拿下敌营](https://fifiiiiili.github.io/samo-creative-briefs/)
+- [骷髅射手，迷雾后的巨刃屠夫](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-fog-boss.html)
 
-当前方案：斥候开路，拿下敌营。包含画面参考、地图规划、分段脚本及豹形移动音效要求。
+骷髅射手为开场探雾版：35 秒、10 段，包含地图、开雾阶段、魔兽式 UI 和 Boss 战示意。
 
-网页图片已内嵌在 `index.html` 中。
+图片均内嵌在各自 HTML 中，页面支持点击放大与打印。
