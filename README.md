@@ -1,5 +1,7 @@
 # samo 创意方案
 
+- [万龙觉醒：骷髅商店可玩预览](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-shop-playable.html)
+
 - [斥候开路，拿下敌营](https://fifiiiiili.github.io/samo-creative-briefs/)
 - [骷髅射手，迷雾后的独眼巨人](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-fog-boss.html)
 - [收服巨熊，破阵夺矿](https://fifiiiiili.github.io/samo-creative-briefs/bear-outpost-mine.html)
@@ -12,3 +14,5 @@
 黑湖射手方案为 42 秒、10 镜，包含竖屏构图、走位与因果、地图总览；三面延伸湖水，仅下方保留营地岸线。射手爬矿反击、被迫拉牙箱，最终获得巨龙坐骑。
 
 图片均内嵌在各自 HTML 中，页面支持点击放大与打印。
+
+骷髅商店为原温室采集广告的换皮预览：骷髅经营、兽人购买、紫色蘑菇采集加工。支持拖动与 WASD / 方向键。角色为参考成片重建的临时 3D 模型，当前用于确认换皮方向，尚未进行投放平台适配验收。
