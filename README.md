@@ -1,5 +1,7 @@
 # samo 创意方案
 
+- [万龙觉醒：骷髅打捞换皮方案](https://fifiiiiili.github.io/samo-creative-briefs/cod-fishing-brief.html) · [直接试玩](https://fifiiiiili.github.io/samo-creative-briefs/cod-fishing-playable.html)
+
 - [万龙觉醒：骷髅商店可玩预览](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-shop-playable.html)
 
 - [斥候开路，拿下敌营](https://fifiiiiili.github.io/samo-creative-briefs/)
