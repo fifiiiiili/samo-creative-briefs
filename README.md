@@ -8,6 +8,7 @@
 - [骷髅射手，迷雾后的独眼巨人](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-fog-boss.html)
 - [收服巨熊，破阵夺矿](https://fifiiiiili.github.io/samo-creative-briefs/bear-outpost-mine.html)
 - [黑湖射手：拉矿遇袭，骑龙越湖](https://fifiiiiili.github.io/samo-creative-briefs/black-lake-archer.html)
+- [寒冰矿工：从挥锤破冰，到骑龙建城](https://fifiiiiili.github.io/samo-creative-briefs/ice-miner.html#map)
 
 骷髅射手为开场探雾版：35 秒、10 段，包含地图、开雾阶段、魔兽式 UI 和 Boss 战示意。
 
@@ -16,5 +17,7 @@
 黑湖射手方案为 42 秒、10 镜，包含竖屏构图、走位与因果、地图总览；三面延伸湖水，仅下方保留营地岸线。射手爬矿反击、被迫拉牙箱，最终获得巨龙坐骑。
 
 图片均内嵌在各自 HTML 中，页面支持点击放大与打印。
+
+寒冰矿工方案包含 8 段可切换分镜、场景总览、完整脚本及 3 张参考图；建议节奏约 43 秒。支持走位标注、下载示意图与打印 PDF。
 
 骷髅商店为原温室采集广告的换皮预览：骷髅经营、兽人购买、紫色蘑菇采集加工。支持拖动与 WASD / 方向键。角色为参考成片重建的临时 3D 模型，当前用于确认换皮方向，尚未进行投放平台适配验收。
