@@ -9,7 +9,7 @@
 - [骷髅射手，迷雾后的独眼巨人](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-fog-boss.html)
 - [收服巨熊，破阵夺矿](https://fifiiiiili.github.io/samo-creative-briefs/bear-outpost-mine.html)
 - [黑湖射手：拉矿遇袭，骑龙越湖](https://fifiiiiili.github.io/samo-creative-briefs/black-lake-archer.html)
-- [寒冰矿工：从挥锤破冰，到骑龙建城](https://fifiiiiili.github.io/samo-creative-briefs/ice-miner.html#map)
+- [寒冰矿工：从挥锤破冰，到基地整体升级](https://fifiiiiili.github.io/samo-creative-briefs/ice-miner.html#map)
 
 骷髅射手为开场探雾版：35 秒、10 段，包含地图、开雾阶段、魔兽式 UI 和 Boss 战示意。
 
@@ -19,6 +19,6 @@
 
 图片均内嵌在各自 HTML 中，页面支持点击放大与打印。
 
-寒冰矿工方案包含 8 段可切换分镜、场景总览、完整脚本及 3 张参考图；建议节奏约 43 秒。保留大块连续冰矿，第二只怪追到原有基地砸门，骷髅孵出幼龙后由幼龙喷火反杀；该段支持砸门、破壳、反杀三个画面切换。支持走位标注、下载示意图与打印 PDF。
+寒冰矿工方案包含 8 段可切换分镜、场景总览、完整脚本及 3 张参考图；建议节奏约 45 秒。保留大块连续冰矿，第二只怪追到原有基地砸门，骷髅孵出幼龙后由幼龙喷火反杀；该段支持砸门、破壳、反杀三个画面切换。终点击败 Boss 后宝箱爆出巨量金币、宝石等宝物，汇回开场的小基地，推动小屋、围墙与设施整体扩建升级。支持走位标注、下载示意图与打印 PDF。
 
 骷髅商店为原温室采集广告的换皮预览：骷髅经营、兽人购买、紫色蘑菇采集加工。支持拖动与 WASD / 方向键。角色为参考成片重建的临时 3D 模型，当前用于确认换皮方向，尚未进行投放平台适配验收。
