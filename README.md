@@ -9,6 +9,7 @@
 - [骷髅射手，迷雾后的独眼巨人](https://fifiiiiili.github.io/samo-creative-briefs/skeleton-fog-boss.html)
 - [收服巨熊，破阵夺矿](https://fifiiiiili.github.io/samo-creative-briefs/bear-outpost-mine.html)
 - [黑湖射手：拉矿遇袭，骑龙越湖](https://fifiiiiili.github.io/samo-creative-briefs/black-lake-archer.html)
+- [地宫选择门：撕熊皮钩子与四房 Boss 路线](https://fifiiiiili.github.io/samo-creative-briefs/samo-dungeon-door-brief.html)
 - [寒冰矿工：从挥锤破冰，到基地整体升级](https://fifiiiiili.github.io/samo-creative-briefs/ice-miner.html#map)
 
 骷髅射手为开场探雾版：35 秒、10 段，包含地图、开雾阶段、魔兽式 UI 和 Boss 战示意。
