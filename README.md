@@ -24,3 +24,4 @@
 
 骷髅商店为原温室采集广告的换皮预览：骷髅经营、兽人购买、紫色蘑菇采集加工。支持拖动与 WASD / 方向键。角色为参考成片重建的临时 3D 模型，当前用于确认换皮方向，尚未进行投放平台适配验收。
 - [CoD 砍木柴孵化龙崽：MASTER A/B 方案（骷髅 / 龙妈）](https://fifiiiiili.github.io/samo-creative-briefs/cod-cutting-reskin/cod_wood_dragon_master.html)
+- [CoD 兽人烤熊爪：第一个兽人先出战方案](https://fifiiiiili.github.io/samo-creative-briefs/cod-cutting-reskin/cod_bearpaw_orc.html)
